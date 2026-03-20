@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+test.json
+test_err.txt
+trace.txt
+.DS_Store
