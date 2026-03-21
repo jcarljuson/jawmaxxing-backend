@@ -63,7 +63,7 @@ async def analyze_face(
         """
 
         try:
-            api_keys = [os.environ.get("GEMINI_API_KEY"), "AIzaSyDilil4XHbcxiHGCTK7JLqNV3rJfj5ilIs"]
+            api_keys = [os.environ.get("GEMINI_API_KEY"), os.environ.get("GEMINI_API_KEY_2")]
             response = None
             for key in api_keys:
                 if not key: continue
